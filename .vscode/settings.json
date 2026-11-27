@@ -1,0 +1,5 @@
+{
+  "rust-analyzer.linkedProjects": [
+    "./anchor/programs/journal/Cargo.toml"
+  ]
+}
