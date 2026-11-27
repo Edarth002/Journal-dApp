@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { lamports as sol } from "@solana/kit";
+import { lamports, lamports as sol } from "@solana/kit";
 import { toast } from "sonner";
 import { useWallet } from "./lib/wallet/context";
 import { useBalance } from "./lib/hooks/use-balance";
@@ -35,7 +35,7 @@ export default function Home() {
     if (!address) return;
     try {
       toast.info("Requesting airdrop...");
-      const sig = await client.airdrop(address, sol(1_000_000_000n));
+      const sig = await client.airdrop(address, lamports(BigInt(1_000_000_000)));
       toast.success("Airdrop received!", {
         description: sig ? (
           <a
@@ -76,7 +76,7 @@ export default function Home() {
   };
 
   return (
-    <div className="relative min-h-screen bg-background text-foreground">
+    <div className="relative min-h-screen bg-background text-foreground font-sans">
       <GridBackground />
 
       <div className="relative z-10">
