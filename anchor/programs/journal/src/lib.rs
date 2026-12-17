@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 
 // `anchor keys sync` replaces this with your program's address.
-declare_id!("B1rWidC6i32p4ZivZRyNvvBwK4wdfkbcPPT2N7xSMcRZ");
+declare_id!("EZcAmnVLZb3VaACNsukyHzvesXn7udCq4yrvyJKdEAot");
 
 #[program]
 pub mod journal {
@@ -49,7 +49,7 @@ pub mod journal {
     }
 }
 
-// A PDA seed can be at most 32 bytes, and the title is one of the seeds.
+// A PDA seed can be at most 32 bytes
 pub const MAX_TITLE_LEN: usize = 32;
 pub const MAX_MESSAGE_LEN: usize = 1000;
 
